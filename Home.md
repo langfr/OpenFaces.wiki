@@ -17,9 +17,8 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p>
-                <span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/borderlayout.png" alt="" style="border: 0px solid black"/></span>
-                <br/>
-                <a href="https://github.com/langfr-Archive/OpenFaces/wiki/BorderLayoutPanel+2.x" title="BorderLayoutPanel 2.x">Documentation</a>
+                <span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/borderlayout.png" alt="" style="border: 0px solid black"/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/BorderLayoutPanel+2.x" title="BorderLayoutPanel 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -37,7 +36,9 @@ OpenFaces is distributed under a dual license model. It means that you can choos
             <p>The <cite>Calendar</cite> component enables the user to select a date from a one-month calendar and easily navigate between months and years. A specific group of dates can be included in a date range. The <cite>Calendar</cite> component can use the client's locale or a specified one. Various style options for different parts of the <cite>Calendar</cite> component let you create the desired look-and-feel.</p>
         </td>
         <td class="confluenceTd" valign="top" width="40%">
-            <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/calendar.gif" alt=""/></span><br/></p>
+            <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/calendar.gif" alt=""/></span><br/>
+            <a href="https://github.com/langfr/OpenFaces/wiki/Calendar+2.x" title="Calendar 2.x">Documentation</a>
+            </p>
         </td>
     </tr>
     </tbody>
@@ -57,6 +58,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/Chart%202.x/pieChart.gif" style="border: 0px solid black" alt=""/></span><br/>
                 <span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/Chart%202.x/barChart.gif" style="border: 0px solid black" alt=""/></span><br/>
                 <span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/Chart%202.x/lineChart.gif" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/Chart+2.x" title="Chart 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -76,6 +78,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/compositefilter.png" alt="" style="border: 0px solid black"/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/CompositeFilter+2.x" title="CompositeFilter 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -94,6 +97,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/Confirmation%202.x/confirmation.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/Confirmation+2.x" title="Confirmation 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -112,6 +116,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/commandbutton.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/CommandButton+2.x" title="CommandButton 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -130,6 +135,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/commandlink.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/CommandLink+2.x" title="CommandLink 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -148,6 +154,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/datatable.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/DataTable+2.x" title="DataTable 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -166,6 +173,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DateChooser%202.x/dateChooser_closed.gif" style="border: 0px solid black" alt=""/></span></p><br/>
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DateChooser%202.x/dateChooser.gif" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/DateChooser+2.x" title="DateChooser 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -184,6 +192,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
             <p><cite>DayTable</cite> is a component that allows displaying and editing schedule of events for a day. Each event has a start time, end time, event name, description and other fields. Although <cite>DayTable</cite> shows events for one day at a time, it is possible to change current day thus making it possible to specify a timetable for an arbitrary period of time. There is also the possibility to show timetable for multiple resources, for example the schedule of tasks for several people.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DayTable%202.x/daytable.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/DayTable+2.x" title="DayTable 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -202,6 +211,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDown_closed.gif" style="border: 0px solid black" alt=""/></span><br/>
                <span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDownField.gif" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/DropDownField+2.x" title="DropDownField 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -220,6 +230,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/dynamicImage.jpg" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/DynamicImage+2.x" title="DynamicImage 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -238,6 +249,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/foldingPanel.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/FoldingPanel+2.x" title="FoldingPanel 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -255,6 +267,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
             <p><cite>GraphicText</cite> is a component that displays styled rotated text. It has API similar to the standard <u>&lt;h:outputText&gt;</u> component, though unlike the <u>&lt;h:outputText&gt;</u> component, the <cite>GraphicText</cite> component displays a text with an image generated on the server. This component can be useful for displaying vertical headers in a table having a lot of thin columns, vertical <tt>TabSet</tt> components, etc.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/GraphicText%202.x/graphicText.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/GraphicText+2.x" title="GraphicText 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -273,6 +286,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/hintLabel.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/HintLabel+2.x" title="HintLabel 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -292,6 +306,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/input%20text/inputtext-main.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/InputText+2.x" title="InputText 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -310,6 +325,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/inputtextarea.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/InputTextarea+2.x" title="InputTextarea 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -328,6 +344,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/layeredpane.jpg" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/LayeredPane+2.x" title="LayeredPane 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -346,6 +363,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/level-indicator/1-main.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/LevelIndicator+2.x" title="LevelIndicator 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -364,6 +382,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/popupLayer.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/PopupLayer+2.x" title="PopupLayer 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -382,6 +401,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/popupmenu.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/PopupMenu+2.x" title="PopupMenu 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -400,6 +420,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/selectbooleancheckbox.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/SelectBooleanCheckbox+2.x" title="SelectBooleanCheckbox 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -418,6 +439,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/selectmanycheckbox.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/SelectManyCheckbox+2.x" title="SelectManyCheckbox 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -436,6 +458,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
          </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/selectOneRadio/selectoneradio-main.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/SelectOneRadio+2.x" title="SelectOneRadio 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -453,6 +476,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td> 
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/slider/main.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/Slider+2.x" title="Slider 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -471,6 +495,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/spinner/1-main.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/Spinner+2.x" title="Spinner 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -490,6 +515,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/suggestionField/1-suggestionField_closed.gif" style="border: 0px solid black" alt=""/></span></p>
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/suggestionField/2-suggestionField.gif" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/SuggestionField+2.x" title="SuggestionField 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -508,6 +534,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/tabbedPane/1-main.gif" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/TabbedPane+2.x" title="TabbedPane 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -526,6 +553,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/tabSet/1-main.gif" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/TabSet+2.x" title="TabSet 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -544,6 +572,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/1-main.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/TreeTable+2.x" title="TreeTable 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -562,6 +591,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/twoListSelection.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/TwoListSelection+2.x" title="TwoListSelection 2.x">Documentation</a>
             </p>
         </td>
     </tr>
@@ -580,6 +610,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/window.png" style="border: 0px solid black" alt=""/></span><br/>
+                <a href="https://github.com/langfr/OpenFaces/wiki/Window+2.x" title="Window 2.x">Documentation</a>
             </p>
         </td>
     </tr>
