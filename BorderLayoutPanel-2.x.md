@@ -22,8 +22,7 @@
                 layout, or can be made draggable and/or collapsible to make a dynamic layout.</p><br>
 <p><span class="image-wrap" style=""><img
                     src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/borderlayout.png"
-                    style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/borderlayoutpanel/" class="external-link" rel="nofollow">Online Demo</a></p>
+                    style="border: 0px solid black"></span><br></p>
 
 
 <h4><a name="BorderLayoutPanel2.x-KeyFeatures"></a>Key Features</h4>
