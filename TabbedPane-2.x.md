@@ -26,9 +26,8 @@
     individual elements.</p>
 
 <p><span class="image-wrap" style="">
-                <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/tabbedPane/1-main.gif"
+                <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/tabbedPane/1-main.gif"
                      style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/tabbedpane/" class="external-link" rel="nofollow">Online Demo</a>
 </p>
 
 <h4><a name="TabbedPane2.x-KeyFeatures"></a>Key Features</h4>
@@ -247,7 +246,7 @@
 <p><br class="atl-forced-newline"></p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     You should specify the <b>frontBorderStyle</b> and <b>backBorderStyle</b> attributes in the same way as
     the CSS border property but without the "border:" prefix.
 </blockquote>
@@ -267,11 +266,11 @@ backBorderStyle=<span class="code-quote">"2px solid blue"</span>
 <p><br class="atl-forced-newline">
     And here is the result:<br>
     <span class="image-wrap" style=""><img
-            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/tabbedPane/2-tabbedPaneBorders.gif"
+            src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/tabbedPane/2-tabbedPaneBorders.gif"
             style="border: 0px solid black"></span></p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     The TabbedPane container ignores the <b>width</b> and <b>height</b> CSS styles. It always expands to 100%.
 </blockquote>
 

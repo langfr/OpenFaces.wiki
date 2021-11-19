@@ -13,10 +13,9 @@
     making it possible to use Ajax request instead of form submission to execute an action and/or reload
     components. </p>
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/commandbutton.png"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/commandbutton.png"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/commandbutton/" class="external-link" rel="nofollow">Online
-        Demo</a></p>
+</p>
 
 <h4><a name="CommandButton2.x-KeyFeatures"></a>Key Features</h4>
 
@@ -37,13 +36,13 @@
 <p>You can turn on the Ajax mode and configure the button to reload the specified set of components instead of
     reloading the whole page by specifying its <b>render</b> attribute. This attribute is specified as a
     space-separated list of component Ids in the same way as the <b>render</b> attribute of the <b><cite><a
-            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax-2.x">Ajax</a></cite></b> component. Specifying this attribute
+            href="https://github.com/langfr/OpenFaces/wiki/Ajax-2.x">Ajax</a></cite></b> component. Specifying this attribute
     will also make <b>action</b> and/or <b>actionListener</b> specified for the button to be executed during the
     Ajax request as well. If the Ajax mode is turned on for the button it doesn't submit data for form's components
     for processing on the server by default, so if you'd like to include some particular components into the Ajax
     request, for their data to be available during action execution or be saved through bindings, you can specify
     the <b>execute</b> attribute. Like the <b>render</b> attribute, this attribute is specified as a space-delimited
-    list of component Ids in the same way as for the <b><cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax-2.x">Ajax</a></cite></b> component.
+    list of component Ids in the same way as for the <b><cite><a href="https://github.com/langfr/OpenFaces/wiki/Ajax-2.x">Ajax</a></cite></b> component.
     Here's a simple example:</p>
 
 <div class="code panel" style="border-width: 1px;">

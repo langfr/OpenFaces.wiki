@@ -20,9 +20,7 @@
 <p>The <b><cite>BorderLayoutPanel</cite></b> component is a container used to layout groups of components by
                 container's edges. The separators between component groups can either be fixed to introduce a static
                 layout, or can be made draggable and/or collapsible to make a dynamic layout.</p><br>
-<p><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/borderlayout.png"
-                    style="border: 0px solid black"></span><br></p>
+<p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/borderlayout.png" style="border: 0px solid black"></span><br></p>
 
 
 <h4><a name="BorderLayoutPanel2.x-KeyFeatures"></a>Key Features</h4>

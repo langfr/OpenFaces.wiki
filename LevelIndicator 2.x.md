@@ -17,7 +17,7 @@
     <p><cite>LevelIndicator</cite> is a component that shows a numeric value in graphic style, similar to
         the LED volume meter and resource meter used in Windows Task Manager.</p>
 
-    <p><img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/1-main.png"/>
+    <p><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/level-indicator/1-main.png"/>
         <br>
     </p>
 
@@ -57,7 +57,7 @@
     <p>The above code will produce the results that can be seen on the image below.</p>
 
     <br/>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/2.png"/>
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/level-indicator/2.png"/>
     <br/>
 
     <p>It is possible to customize the direction that should be used to fill the <cite>LevelIndicator</cite>
@@ -103,7 +103,7 @@
     <p>The above code example will produce the following results.</p>
 
     <p>
-        <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/3.png"/>
+        <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/level-indicator/3.png"/>
     </p>
 
     <h4><a name="LevelIndicator2.x-CustomizingStyles"></a>Customizing Styles</h4>
@@ -126,7 +126,7 @@
     </div>
 
     <p>
-        <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/4.png"/>
+        <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/level-indicator/4.png"/>
     </p>
 
     <p>You can also customize the brightness of the "inactive" segments – the segments that are currently "turned off"

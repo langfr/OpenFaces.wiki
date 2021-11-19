@@ -94,7 +94,7 @@
 
 <ol>
     <li>(Optional) If you want to turn on automatic client-side validation for all pages, add the following lines to the
-        WEB-INF/web.xml file (see <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Validation+Framework+2.x" title="Validation Framework 2.x">Validation
+        WEB-INF/web.xml file (see <a href="https://github.com/langfr/OpenFaces/wiki/Validation+Framework+2.x" title="Validation Framework 2.x">Validation
             Framework</a> documentation for more information):
         <div class="code panel" style="border-width: 1px;">
             <div class="codeContent panelContent">
@@ -219,7 +219,7 @@
 </div>
 
 <p>You can always see what's new in nightly builds relative to the latest production build in <a
-        href="https://sites.google.com/a/teamdev.com/openfaces-support/documentation/what-s-new-in-nightly-builds"
+        href="https://sites.google.com/a/langfr.com/openfaces-support/documentation/what-s-new-in-nightly-builds"
         class="external-link" rel="nofollow">this document</a>.</p>
 
 
@@ -289,14 +289,14 @@
             <td class="confluenceTd"><b>org.openfaces.ajax.sessionExpiration</b></td>
             <td class="confluenceTd"> The application-wide setting that specifies the way session expiration is handled.
                 Property has two possible values <i>"default"</i> (default value) and <i>"silent"</i>. For more details
-                see <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax+Framework+2.x" title="Ajax Framework 2.x">Ajax Framework</a>
+                see <a href="https://github.com/langfr/OpenFaces/wiki/Ajax+Framework+2.x" title="Ajax Framework 2.x">Ajax Framework</a>
                 documentation.
             </td>
         </tr>
         <tr>
             <td class="confluenceTd"><b>org.openfaces.validation.clientValidation</b></td>
             <td class="confluenceTd"> The application-wide settings of the OpenFaces validation framework. For more
-                details see <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Validation+Framework+2.x#ValidationFramework2.x-ApplicationSettings">Validation
+                details see <a href="https://github.com/langfr/OpenFaces/wiki/Validation+Framework+2.x#ValidationFramework2.x-ApplicationSettings">Validation
                     Framework</a> documentation.
             </td>
         </tr>
@@ -313,7 +313,7 @@
             <td class="confluenceTd"> The flag that indicates whether or not validatable components use the default
                 presentation if no validation or conversion error presentation is set for these components. This
                 property is relevant when client-side validation is turned on for the application. For more details see
-                <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Validation+Framework+2.x#ValidationFramework2.x-ApplicationSettings">Validation
+                <a href="https://github.com/langfr/OpenFaces/wiki/Validation+Framework+2.x#ValidationFramework2.x-ApplicationSettings">Validation
                     Framework</a> documentation.
             </td>
         </tr>
@@ -322,7 +322,7 @@
             <td class="confluenceTd"> The flag that indicates whether or not validatable components use the default
                 presentation if no validation or conversion error presentation is set for these components. This
                 property is relevant when client-side validation is turned off for the application. For more details see
-                <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Validation+Framework+2.x#ValidationFramework2.x-ApplicationSettings">Validation
+                <a href="https://github.com/langfr/OpenFaces/wiki/Validation+Framework+2.x#ValidationFramework2.x-ApplicationSettings">Validation
                     Framework</a> documentation.
             </td>
         </tr>
@@ -343,21 +343,21 @@
             <td class="confluenceTd"><b>org.openfaces.ajaxMessageHTML</b></td>
             <td class="confluenceTd"> Specifies the message that appears when any Ajax request is in progress. This
                 parameter should be specified as portion of HTML that will be shown in the upper-right corner upon an
-                Ajax request. For more details see <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax+Framework+2.x" title="Ajax Framework 2.x">Ajax
+                Ajax request. For more details see <a href="https://github.com/langfr/OpenFaces/wiki/Ajax+Framework+2.x" title="Ajax Framework 2.x">Ajax
                     Framework</a> section in the OpenFaces Developers Guide.
             </td>
         </tr>
         <tr>
             <td class="confluenceTd"><b>org.openfaces.autoSaveFocus</b></td>
             <td class="confluenceTd"> The flag that indicates whether or not focus is saved between form submissions for
-                all application pages. For more details see <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Focus+2.x" title="Focus 2.x">Focus
+                all application pages. For more details see <a href="https://github.com/langfr/OpenFaces/wiki/Focus+2.x" title="Focus 2.x">Focus
                     Component</a> documentation.
             </td>
         </tr>
         <tr>
             <td class="confluenceTd"><b>org.openfaces.autoSaveScrollPos</b></td>
             <td class="confluenceTd"> The flag that indicates whether or not the scroll position is tracked for all
-                application pages. For more details see <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/ScrollPosition+2.x"
+                application pages. For more details see <a href="https://github.com/langfr/OpenFaces/wiki/ScrollPosition+2.x"
                                                            title="ScrollPosition 2.x">Scroll Position Component</a>
                 documentation.
             </td>

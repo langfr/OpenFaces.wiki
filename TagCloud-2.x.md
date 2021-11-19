@@ -29,9 +29,8 @@
 <p>The <cite>TagCloud</cite> component is used to display cloud of tags in several layout types.</p>
 <td class="confluenceTd" valign="top" width="40%">
 <p>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/tagCloud.png"/>
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/tagCloud.png"/>
     <br>
-    <a href="http://www.openfaces.org/demo/tagcloud/" class="external-link" rel="nofollow">Online Demo</a>
 </p>
 
 
@@ -108,14 +107,14 @@
 
 <p>The TagCloud component allows you to trigger server-side actions with form submission or with Ajax (by click on tag
     item). Methods which will handle these actions should be specified in the <b>action</b> and/or <b>actionListener</b>
-    attributes (to know the difference between these attributes, see the <cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax+Framework+2.x"
+    attributes (to know the difference between these attributes, see the <cite><a href="https://github.com/langfr/OpenFaces/wiki/Ajax+Framework+2.x"
                                                                                   title="Ajax Framework 2.x">Ajax
         Framework</a></cite> documentation page). Naturally, these methods have access to the selected tag item as shown
     in an example below.</p>
 
 <p>You can turn on the Ajax mode and configure the TagCloud to reload the specified set of components instead of
     reloading the whole page by specifying its <b>render</b> attribute. This attribute is specified as a space-separated
-    list of component Ids in the same way as the <b>render</b> attribute of the <cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax+2.x"
+    list of component Ids in the same way as the <b>render</b> attribute of the <cite><a href="https://github.com/langfr/OpenFaces/wiki/Ajax+2.x"
                                                                                          title="Ajax 2.x">Ajax</a></cite>
     component. Specifying this attribute will also make action and/or actionListener specified for the component to be
     executed during the Ajax request as well. If the Ajax mode is turned on it doesn't submit data for form's components

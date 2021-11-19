@@ -102,9 +102,8 @@
     nodes on the client or server side.</p>
 
 <p><span class="image-wrap" style="">
-                <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/1-main.png"
+                <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/1-main.png"
                      style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/treetable/" class="external-link" rel="nofollow">Online Demo</a>
 </p>
 
 <h4><a name="TreeTable2.x-KeyFeatures"></a>Key Features</h4>
@@ -473,7 +472,7 @@
     </div>
 </div>
 
-<p>Please also read the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x#DataTable2.x-SpecifyingHeaderandFooter">Specifying Header and
+<p>Please also read the <a href="https://github.com/langfr/OpenFaces/wiki/DataTable+2.x#DataTable2.x-SpecifyingHeaderandFooter">Specifying Header and
     Footer</a> section in DataTable documentation for the description of two ways of specifying column's header and
     footer and a way of specifying column name for bound components such as a composite filter or a column visibility
     menu.</p>
@@ -771,7 +770,7 @@
 </div>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     The TreeTable's <b>width</b> attribute must be specified when using the column resizing feature.
 </blockquote>
 
@@ -945,7 +944,7 @@
 <p>The following figure shows all the facets defined in the previous example:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/2-treeTableFacets.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/2-treeTableFacets.gif"
         style="border: 0px solid black"></span></p>
 
 <h4><a name="TreeTable2.x-EmptyDataMessage"></a>Empty Data Message</h4>
@@ -1211,7 +1210,7 @@
     <li>place filter components inside of the table or anywhere on the page,</li>
     <li>customize all aspects of filtering behavior including search condition, case sensitivity, etc.,</li>
     <li>customize all aspects of filters' visual appearance,</li>
-    <li>use the composite filter builder (the <cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter+2.x"
+    <li>use the composite filter builder (the <cite><a href="https://github.com/langfr/OpenFaces/wiki/CompositeFilter+2.x"
                                                        title="CompositeFilter 2.x">CompositeFilter</a></cite> component)
         as a universal filter component to allow the user build complex filter criteria interactively.
     </li>
@@ -1239,7 +1238,7 @@
     </li>
     <li><u>&lt;o:compositeFilter&gt;</u> – displays a filter builder component where the user can compose a set of
         criteria based on table's columns. See the <a href="#TreeTable2.x-UsingCompositeFilter">Using Composite
-            Filter</a> section below and the <cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter+2.x"
+            Filter</a> section below and the <cite><a href="https://github.com/langfr/OpenFaces/wiki/CompositeFilter+2.x"
                                                       title="CompositeFilter 2.x">CompositeFilter</a></cite> component
         documentation.
     </li>
@@ -1339,7 +1338,7 @@
 
 <p>The <cite>CompositeFilter</cite> component can also be used as a standalone filter where the user-composed filter
     criteria can be used by the application code without explicit attachment to a table. Please read the full
-    information about using the composite filter on the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter+2.x"
+    information about using the composite filter on the <a href="https://github.com/langfr/OpenFaces/wiki/CompositeFilter+2.x"
                                                            title="CompositeFilter 2.x"><cite>CompositeFilter</cite>
         documentation</a> page, and the sections below cover the details of using the simple filters.</p>
 
@@ -1493,7 +1492,7 @@
 <p>There are also many drop-down field specific attributes in the <u>&lt;o:dropDownFieldFilter&gt;</u> tag. These are
     attributes such as <b>buttonAlignment</b>, <b>listAlignment</b>, <b>listStyle</b>, <b>listItemStyle</b>, etc. They
     have the same meaning as their counterparts in the <b>&lt;o:dropDownField&gt;</b> tag. Please see the <a
-            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DropDownField+2.x#DropDownField2.x-CustomizingAppearance">DropDownField</a> documentation
+            href="https://github.com/langfr/OpenFaces/wiki/DropDownField+2.x#DropDownField2.x-CustomizingAppearance">DropDownField</a> documentation
     for the description of these attributes.</p>
 
 <h5><a name="TreeTable2.x-FilteringRelatedStyles"></a>Filtering-Related Styles</h5>
@@ -1503,7 +1502,7 @@
     sub-header row and the column header.</p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     You should specify the <b>subHeaderRowSeparator</b> attribute in the same way as the CSS border property
     but without the prefix <i>"border:"</i>. For example, subHeaderRowSeparator="1px dotted black".
 </blockquote>
@@ -1528,7 +1527,7 @@
     the <cite>TreeTable</cite> is similar in usage to that in the <cite>DataTable</cite> component. The difference,
     however, is <em>how</em> single and multiple selection modes are configured in the <cite>TreeTable</cite> component
     (see the sections below). To learn more about the selection feature, please refer to the <a
-            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x#DataTable2.x-RowSelection">appropriate section</a> in the
+            href="https://github.com/langfr/OpenFaces/wiki/DataTable+2.x#DataTable2.x-RowSelection">appropriate section</a> in the
     <cite>DataTable</cite> documentation.</p>
 
 <h5><a name="TreeTable2.x-SingleSelectionMode"></a>Single Selection Mode</h5>
@@ -1605,7 +1604,7 @@
         submitted and thus only <cite>TreeTable</cite> parameters themselves are available on the server during the Ajax
         request, though you can include additional components into the list of submitted components using the
         <b>execute</b> attribute. See the details on using the <b>render</b> and <b>execute</b> attributes in the <a
-                href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CommandButton+2.x" title="CommandButton 2.x">CommandButton</a> documentation.
+                href="https://github.com/langfr/OpenFaces/wiki/CommandButton+2.x" title="CommandButton 2.x">CommandButton</a> documentation.
     </li>
 </ul>
 
@@ -1624,7 +1623,7 @@
 
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     Note that, in general, it is not recommended to create a design that depends on the way that component's
     HTML is rendered. As a solution, the dedicated component's xxxStyle/xxxClass attributes should be used
     for styling different parts of components instead.
@@ -2175,7 +2174,7 @@
 </div>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutually exclusive.
 </blockquote>
 <p>It is also possible to specify both free cells and explicitly-bound cells inside of the same <u>&lt;o:row&gt;</u>
@@ -2262,7 +2261,7 @@
             <td class="confluenceTd"><b>headerSectionStyle</b></td>
             <td class="confluenceTd"><b>headerSectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-1-headerSectionStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/table-1-headerSectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2270,7 +2269,7 @@
             <td class="confluenceTd"><b>bodySectionStyle</b></td>
             <td class="confluenceTd"><b>bodySectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-1-bodySectionStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/table-1-bodySectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2278,7 +2277,7 @@
             <td class="confluenceTd"><b>footerSectionStyle</b></td>
             <td class="confluenceTd"><b>footerSectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-1-footerSectionStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/table-1-footerSectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         </tbody>
@@ -2309,7 +2308,7 @@
             <td class="confluenceTd"><b>commonHeaderRowStyle</b></td>
             <td class="confluenceTd"><b>commonHeaderRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-1-commonHeaderRowStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-1-commonHeaderRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2317,7 +2316,7 @@
             <td class="confluenceTd"><b>headerRowStyle</b></td>
             <td class="confluenceTd"><b>headerRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-2-headerRowStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-2-headerRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2325,7 +2324,7 @@
             <td class="confluenceTd"><b>subHeaderRowStyle</b></td>
             <td class="confluenceTd"><b>subHeaderRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-3-filterRowStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-3-filterRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2351,7 +2350,7 @@
             <td class="confluenceTd"><b>footerRowStyle</b></td>
             <td class="confluenceTd"><b>footerRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-7-footerRowStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-7-footerRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2359,7 +2358,7 @@
             <td class="confluenceTd"><b>commonFooterRowStyle</b></td>
             <td class="confluenceTd"><b>commonFooterRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-8-commonFooterRowStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-8-commonFooterRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         </tbody>
@@ -2368,7 +2367,7 @@
 
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 
     NOTE that although row style attribute declarations, and other <cite>TreeTable</cite> styling
     attributes, specify the way that appropriate parts of <cite>TreeTable</cite> component will look from
@@ -2408,7 +2407,7 @@
 <p>And here is the result:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/3-treeTableStyles_XP.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/3-treeTableStyles_XP.gif"
         style="border: 0px solid black"></span></p>
 
 <h5><a name="TreeTable2.x-ColumnStyles"></a>Column Styles</h5>
@@ -2563,7 +2562,7 @@
 <p>And here is the result:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/4-treeTableSeparators_XP.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/treeTable/4-treeTableSeparators_XP.gif"
         style="border: 0px solid black"></span></p>
 
 <h5><a name="TreeTable2.x-ColumnGroupSeparators"></a>Column Group Separators</h5>
@@ -2848,7 +2847,7 @@
     </li>
     <li>Resources from the <u>&lt;f:loadBundle&gt;</u> tag cannot be used inside Ajax-enabled components. Though this
         can easily be solved by using the <u>&lt;o:loadBundle&gt;</u> component. See the <a
-                href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/LoadBundle+2.x" title="LoadBundle 2.x">LoadBundle</a> documentation.
+                href="https://github.com/langfr/OpenFaces/wiki/LoadBundle+2.x" title="LoadBundle 2.x">LoadBundle</a> documentation.
     </li>
     <li>Component binding of&nbsp;<cite>TreeTable</cite><cite>&nbsp;and&nbsp;</cite><cite>Column&nbsp;</cite><cite>components
         cannot be used for session-scope bean</cite></li>

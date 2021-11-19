@@ -21,14 +21,13 @@
                 of the <b><cite>DateChooser</cite></b> component can be customized.</p>
 
 <p><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DateChooser%202.x/dateChooser_closed.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DateChooser%202.x/dateChooser_closed.gif"
                     style="border: 0px solid black"></span></p>
 
 <p><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DateChooser%202.x/dateChooser.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DateChooser%202.x/dateChooser.gif"
                     style="border: 0px solid black"></span><br>
-<a href="http://www.openfaces.org/demo/datechooser/" class="external-link" rel="nofollow">Online
-                    Demo</a></p>
+</p>
 
 
 <h4><a name="DateChooser2.x-KeyFeatures"></a>Key Features</h4>
@@ -142,13 +141,13 @@
     Conversion is triggered on the <b>onchange</b> event and failed conversion does not block page submission. The error
     message is shown with the <b><cite>FloatingIconMessage</cite></b> component by default. You can add your own
     component, for example a OpenFaces-supplied <b><cite>Message</cite></b> component. For more information about
-    validation messages, see <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Validation-Framework-2.x">Validation
+    validation messages, see <a href="https://github.com/langfr/OpenFaces/wiki/Validation-Framework-2.x">Validation
         Framework</a> documentation). At the moment, convertion errors are shown only if the client-side validation is
     turned on.</p>
 
 <p>You can use the <b><cite>javax.faces.convert.DateTimeConverter.CONVERSION</cite></b> property from
     Messages.properties to localize a conversion error message. For more details about message bundles, see <a
-            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Validation-Framework-2.x">Validation Framework</a>
+            href="https://github.com/langfr/OpenFaces/wiki/Validation-Framework-2.x">Validation Framework</a>
     documentation.</p>
 
 <h4><a name="DateChooser2.x-CustomizingtheAppearance"></a>Customizing the Appearance</h4>
@@ -161,7 +160,7 @@
 <p>Also, you can change the default <u><i>Today</i></u> and <u><i>None</i></u> labels by using the <b>todayText</b> and
     <u><i>noneText</i></u> attributes. In addition, you can specify whether&nbsp;to show
     the&nbsp;<b><cite>Calendar's</cite></b> footer by using a&nbsp;boolean <b>showFooter</b> attribute. For more details
-    about the <b><cite>Calendar</cite></b> component, see <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Calendar-2.x">Calendar
+    about the <b><cite>Calendar</cite></b> component, see <a href="https://github.com/langfr/OpenFaces/wiki/Calendar-2.x">Calendar
         documentation</a>.</p>
 
 <p>In this example, the first day of the week is Sunday. French is used as a local language and France is used as a

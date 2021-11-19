@@ -18,9 +18,9 @@
     prompt
     text (is displayed when component's value is empty).</p>
 <p>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/inputtext-main.png">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/input%20text/inputtext-main.png">
     <br>
-    <a href="http://www.openfaces.org/demo/inputtext/" class="external-link" rel="nofollow">Online Demo</a></p>
+</p>
 
 <h4><a name="InputText2.x-KeyFeatures"></a>Key Features</h4>
 
@@ -62,7 +62,7 @@
 </div>
 
 <p>And here is the result:<br>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/1-promptText.gif"><br
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/input%20text/1-promptText.gif"><br
             class="atl-forced-newline">
     Once you focus this component, the prompt text disappears for you to enter the text. If you leave the text
     field
@@ -126,11 +126,11 @@
 
 <p>And here is the result:<br>
         <span class="image-wrap" style=""><img
-                src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/2-promptTextStyle.gif"
+                src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/input%20text/2-promptTextStyle.gif"
                 style="border: 0px solid black"></span><br>
     When the user is typing the value, this style is changed to the following:<br>
         <span class="image-wrap" style=""><img
-                src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/3-inputTextStyle.gif"
+                src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/input%20text/3-inputTextStyle.gif"
                 style="border: 0px solid black"></span><br class="atl-forced-newline">
     <br class="atl-forced-newline"></p>
 

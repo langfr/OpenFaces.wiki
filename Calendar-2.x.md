@@ -30,10 +30,9 @@
                 clears any current date selection.</p>
 
             <p><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/calendar.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/calendar.gif"
                     style="border: 0px solid black"></span><br>
                 <br>
-                <a href="http://www.openfaces.org/demo/calendar/" class="external-link" rel="nofollow">Online Demo</a>
             </p>
 
 <h4><a name="Calendar2.x-KeyFeatures"></a>Key Features</h4>

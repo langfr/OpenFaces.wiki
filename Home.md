@@ -19,7 +19,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
             <p>
                 <span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/borderlayout.png" alt="" style="border: 0px solid black"/></span>
                 <br/>
-                <a href="https://github.com/TeamDev-Archive/OpenFaces/wiki/BorderLayoutPanel+2.x" title="BorderLayoutPanel 2.x">Documentation</a>
+                <a href="https://github.com/langfr-Archive/OpenFaces/wiki/BorderLayoutPanel+2.x" title="BorderLayoutPanel 2.x">Documentation</a>
             </p>
         </td>
     </tr>

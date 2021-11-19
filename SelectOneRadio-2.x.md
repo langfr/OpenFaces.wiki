@@ -18,10 +18,9 @@
     images, rollover and focused styles and so on.</p>
 
 <p><span class="image-wrap" style="">
-                <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/selectOneRadio/selectoneradio-main.png"
+                <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/selectOneRadio/selectoneradio-main.png"
                      style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/selectoneradio/" class="external-link" rel="nofollow">Online
-        Demo</a></p>
+</p>
 
 <h4><a name="SelectOneRadio2.x-KeyFeatures"></a>Key Features</h4>
 

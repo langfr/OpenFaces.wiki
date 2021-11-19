@@ -19,8 +19,7 @@
         &lt;c:forEach&gt;</u> tag, though it can be used to overcome some of the shortcomings of <u>
         &lt;c:forEach&gt;</u>
     tag and to eliminate the need for an additional JSTL dependency.<br>
-
-<a href="http://www.openfaces.org/demo/foreach/" class="external-link" rel="nofollow">Online Demo</a></p>
+</p>
 
 
 <h4><a name="ForEach2.x-KeyFeatures"></a>Key Features</h4>

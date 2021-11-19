@@ -23,10 +23,9 @@
     <b><cite>DataTable</cite></b> and <b><cite>TreeTable</cite></b> components and serve as an external
     filter in addition to column filtering options.</p>
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/compositefilter.png"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/compositefilter.png"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/compositefilter/CompositeFilter.jsf">Online
-        Demo</a></p>
+</p>
 
 <h4><a name="CompositeFilter2.x-KeyFeatures"></a>Key Features</h4>
 

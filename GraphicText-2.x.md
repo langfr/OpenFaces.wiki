@@ -18,10 +18,9 @@
     vertical <tt>TabSet</tt> components, etc.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/GraphicText%202.x/graphicText.png"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/GraphicText%202.x/graphicText.png"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/graphictext/" class="external-link" rel="nofollow">Online
-        Demo</a></p>
+</p>
 
 
 <h4><a name="GraphicText2.x-KeyFeatures"></a>Key Features</h4>
@@ -83,43 +82,43 @@
         <tr>
             <td class="confluenceTd"> leftToRight</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text0.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text0.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
             <td class="confluenceTd"> rightToLeft</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text180.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text180.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
             <td class="confluenceTd"> topToBottom</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text270.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text270.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
             <td class="confluenceTd"> bottomToTop</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text90.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text90.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
             <td class="confluenceTd"> 145 degrees</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text145.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text145.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
             <td class="confluenceTd"> 225 degrees</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text225.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text225.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
             <td class="confluenceTd"> 315 degrees</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text315.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/GraphicText%202.x/text315.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         </tbody>

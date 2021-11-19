@@ -21,9 +21,9 @@
 
 <p><span class="image-wrap" style="">
     <img
-            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/window.png"
+            src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/window.png"
             style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/window/" class="external-link" rel="nofollow">Online Demo</a></p>
+</p>
 
 <h4><a name="Window2.x-KeyFeatures"></a>Key Features</h4>
 
@@ -324,7 +324,7 @@
     specifies a server action that should be executed when the button is pressed, similar to the <b>action</b> attribute
     of the standard <u>&lt;h:commandButton&gt;</u> tag or the <u>&lt;o:commandButton&gt;</u> tag. In addition, like in
     the <u>&lt;o:commandButton&gt;</u> tag, it is possible to use built-in Ajax capabilities in the <u>&lt;o:captionButton&gt;</u>
-    tag with the <b>render</b> and <b>execute</b> attributes (see the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CommandButton+2.x"
+    tag with the <b>render</b> and <b>execute</b> attributes (see the <a href="https://github.com/langfr/OpenFaces/wiki/CommandButton+2.x"
                                                                          title="CommandButton 2.x">CommandButton</a>
     documentation for details on using these attributes.</p>
 

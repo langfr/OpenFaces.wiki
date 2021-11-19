@@ -248,7 +248,7 @@
 </div>
 
 <p>You can always see what's new in nightly builds relative to the latest production build in <a
-        href="https://sites.google.com/a/teamdev.com/openfaces-support/documentation/what-s-new-in-nightly-builds"
+        href="https://sites.google.com/a/langfr.com/openfaces-support/documentation/what-s-new-in-nightly-builds"
         class="external-link" rel="nofollow">this document</a>.</p>
 
 <h4><a name="InstallationandConfiguration2.x-InstallationinJSR168PortletsEnvironment"></a>Installation in JSR-168
@@ -271,7 +271,7 @@ href='/&lt;AppName&gt;/META-INF/resources/openfaces/<span class="code-keyword">d
     Adding this CSS reference is portal server-specific. For more details, read related server documentation.</p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif"/>
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif"/>
     JBoss Portal 2.4.1 comes with bundled MyFaces 1.1.1. The OpenFaces library requires MyFaces 1.1.4 in
     order for Ajax to work properly in JBoss Portal. You can fix this by replacing the myfaces-iml.jar and
     myfaces-api.jar files in the &lt;PATH_TO_JBOSS_PORTAL_SERVER&gt;\server\default\deploy\jbossweb-tomcat55.sar\jsf-libs
@@ -528,7 +528,7 @@ href='/&lt;AppName&gt;/META-INF/resources/openfaces/<span class="code-keyword">d
     please change <b>JSF implementation</b> option to <i>"SunRI1.2"</i>.</p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif"/>
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif"/>
     IMPORTANT: Make sure to restart the WebSphere application server after you have changed this setting,
     for the changes to take effect.
 </blockquote>

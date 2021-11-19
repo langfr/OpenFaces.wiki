@@ -17,10 +17,9 @@
     array or specifying it as an implementation of the <tt>java.awt.image.RenderedImage</tt> interface.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/dynamicImage.jpg"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/dynamicImage.jpg"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/dynamicimage/" class="external-link" rel="nofollow">Online
-        Demo</a></p>
+</p>
 
 
 <h4><a name="DynamicImage2.x-KeyFeatures"></a>Key Features</h4>

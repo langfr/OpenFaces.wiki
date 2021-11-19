@@ -16,11 +16,9 @@
 <p>
 
     <br/>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/hintLabel.png"/>
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/hintLabel.png"/>
     <br>
-    <a href="http://www.openfaces.org/demo/hintlabel/" class="external-link" rel="nofollow">Online Demo</a>
-
-
+</p>
 <h4><a name="HintLabel2.x-KeyFeatures"></a>Key Features</h4>
 
 <ul>
@@ -49,7 +47,7 @@
 </div>
 <div class="panelMacro">
     <blockquote>
-        <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif"/>
+        <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif"/>
         The <cite>HintLabel</cite> text is rendered using a block HTML element and occupies 100% width by
         default. So in most cases you may omit explicit width specification, for example when inserting
         <cite>HintLabel</cite> inside of <cite>DataTable</cite>, and it will use the entire available width.

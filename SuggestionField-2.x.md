@@ -26,19 +26,18 @@
 
 <p>The <cite>SuggestionField</cite> component is an input component that shows a list of suggestions based
     on user input and completes user input right in the input field. It has a similar functionality to <a
-            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DropDownField+2.x" title="DropDownField 2.x">DropDownField</a>, but unlike
+            href="https://github.com/langfr/OpenFaces/wiki/DropDownField+2.x" title="DropDownField 2.x">DropDownField</a>, but unlike
     <cite>DropDownField</cite> it looks like a plain text field. You can create a multi-column drop-down
     list and embed JSF components into it.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/suggestionField/1-suggestionField_closed.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/suggestionField/1-suggestionField_closed.gif"
         style="border: 0px solid black"></span></p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/suggestionField/2-suggestionField.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/suggestionField/2-suggestionField.gif"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/suggestionfield/" class="external-link" rel="nofollow">Online
-        Demo</a></p>
+</p>
 
 <h4><a name="SuggestionField2.x-KeyFeatures"></a>Key Features</h4>
 
@@ -145,7 +144,7 @@
         tags in any order you need.
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif"/>
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif"/>
     You can specify only non-null item value objects in any approach you use to specify suggestion
                         list items.
 </blockquote>
@@ -306,17 +305,17 @@
 <p>The <cite>SuggestionField</cite> component lets you specify a suggestion list to be displayed in multiple columns.
     The list of columns is specified using the <u>&lt;o:column&gt;</u> tags within the <u>&lt;o:suggestionField&gt;</u>
     tag. Child components of the <u>&lt;o:column&gt;</u> tag are used to render each cell of the current item just like
-    in the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x" title="DataTable 2.x">DataTable 2.x</a> component. As in case of
+    in the <a href="https://github.com/langfr/OpenFaces/wiki/DataTable+2.x" title="DataTable 2.x">DataTable 2.x</a> component. As in case of
     specifying child components described in the previous section, you should use a request-scope variable referring to
     the current item data in order for child components to display different data for each respective item.</p>
 
-<p>You can specify the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x#DataTable2.x-ColumnFacets">"header" and "footer" facets </a>,
-    <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x#DataTable2.x-ColumnStyles">styles</a> and <a
-            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x#DataTable2.x-SpecifyingUserEvents">client-side events</a> for the <u>&lt;o:column&gt;</u>
+<p>You can specify the <a href="https://github.com/langfr/OpenFaces/wiki/DataTable+2.x#DataTable2.x-ColumnFacets">"header" and "footer" facets </a>,
+    <a href="https://github.com/langfr/OpenFaces/wiki/DataTable+2.x#DataTable2.x-ColumnStyles">styles</a> and <a
+            href="https://github.com/langfr/OpenFaces/wiki/DataTable+2.x#DataTable2.x-SpecifyingUserEvents">client-side events</a> for the <u>&lt;o:column&gt;</u>
     tag. Also, the <u>&lt;o:column&gt;</u> tag has the <b>width</b>, <b>align</b> and <b>valign</b> attributes that are
     rendered onto the <u>&lt;col&gt;</u> tag of the respective column. In addition, it is possible to group several
     columns using the <u>&lt;o:columnGroup&gt;</u> tag and add additional group headers. For more details about the <u>
-        &lt;o:column&gt;</u> and <u>&lt;o:columnGroup&gt;</u> tags, see the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x"
+        &lt;o:column&gt;</u> and <u>&lt;o:columnGroup&gt;</u> tags, see the <a href="https://github.com/langfr/OpenFaces/wiki/DataTable+2.x"
                                                                                title="DataTable 2.x">DataTable 2.x</a>
     component documentation.</p>
 
@@ -677,7 +676,7 @@
 </div>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     All style attributes for a multi-column suggestion list should be specified as the CSS "border" property
     but without the prefix "border:".
 </blockquote>

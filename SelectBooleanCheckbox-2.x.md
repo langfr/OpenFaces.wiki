@@ -18,11 +18,8 @@
         component that adds such possibilities as tri-state support, customizing checkbox images and
         state-dependent styles.</p>
 
-    <p><span class="image-wrap" style="">
-                    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/selectbooleancheckbox.png"
-                            style="border: 0px solid black"></span><br>
-        <a href="http://www.openfaces.org/demo/selectbooleancheckbox/" class="external-link" rel="nofollow">Online
-            Demo</a></p>
+    <p><span class="image-wrap" style=""><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/selectbooleancheckbox.png" style="border: 0px solid black"></span><br>
+    </p>
 
     <h4><a name="SelectBooleanCheckbox2.x-KeyFeatures"></a>Key Features</h4>
 

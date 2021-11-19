@@ -18,9 +18,9 @@
     handle, bar, ticks and ticks labels, text field and increase/decrease buttons, which can add-on.</p>
 
 <p><span class="image-wrap" style="">
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/slider/main.png"
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/slider/main.png"
      style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/slider/" class="external-link" rel="nofollow">Online Demo</a></p>
+</p>
 
 
 <h4><a name="Slider2.x-KeyFeatures"></a>Key Features</h4>
@@ -125,7 +125,7 @@
 </div>
 
 <p>The result slider will look as follows: <span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/slider/2-currencyPattern.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/slider/2-currencyPattern.gif"
         style="border: 0px solid black"></span></p>
 
 <p>Please note that <b>maxIntegerDigits</b> and <b>minIntegerDigits</b> attributes are not supported currently. Only an

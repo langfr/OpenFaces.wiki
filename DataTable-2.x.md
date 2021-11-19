@@ -133,10 +133,9 @@
                 the <b><cite>DataTable</cite></b> component provides special support for handling large datasets with
                 minimal overhead.</p>
 <p><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/datatable.png"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/datatable.png"
                     style="border: 0px solid black"></span><br>
-                <a href="http://www.openfaces.org/demo/datatable/" class="external-link" rel="nofollow">Online Demo</a>
-            </p>
+</p>
 
 <h4><a name="DataTable2.x-KeyFeatures"></a>Key Features</h4>
 
@@ -383,7 +382,7 @@
 
 <h6><a name="DataTable2.x-SpecifyingHeaderandFooter"></a>Specifying Header and Footer</h6>
 
-<p>Some components bound to a DataTable such as a <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter-2.x">CompositeFilter</a>
+<p>Some components bound to a DataTable such as a <a href="https://github.com/langfr/OpenFaces/wiki/CompositeFilter-2.x">CompositeFilter</a>
     component or column visibility popup menu require displaying column names. In cases when the <b>"header"</b> facet
     contains a <tt>UIInput</tt> component such as <u>&lt;h:outputText&gt;</u> the column name can be extracted from the
     facet's content automatically (the value of the first <tt>UIInput</tt> is taken), though it is not always possible,
@@ -690,7 +689,7 @@
 </div>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     The table's <b>width</b> attribute must be specified when using the column resizing feature.
 </blockquote>
 
@@ -831,7 +830,7 @@
 <p>In the following figure, you can see all the facets defined in the previous example:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTableFacets.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTableFacets.gif"
         style="border: 0px solid black"></span></p>
 
 <h4><a name="DataTable2.x-DisplayingaMessageforEmptyData"></a>Displaying a Message for Empty Data</h4>
@@ -1096,32 +1095,32 @@
         <tr>
             <td class="confluenceTd"> Ctrl+Home</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/command.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/command.gif"
                     style="border: 0px solid black"></span>+ <span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/upleft.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/upleft.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the first page.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> Ctrl+End</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/command.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/command.gif"
                     style="border: 0px solid black"></span>+ <span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/downright.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/downright.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the last page.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> Page Up</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/up.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/up.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the next page.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> Page Down</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/down.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/down.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the previous page.</td>
         </tr>
@@ -1159,7 +1158,7 @@
     below or above the <b><cite>DataTable</cite></b> component.</p>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
             Make sure to specify the <b>id</b> attribute for the the <u>&lt;o:dataTablePaginator&gt;</u> tag when
                 placing it inside of <b>"above"</b> or <b>"below"</b> facets. See the <a
                         href="#DataTable2.x-Specifyingthecontentofthe%22above%22and%22below%22facets">Specifying the
@@ -1265,7 +1264,7 @@
 <p>And here's the result of the <b><cite>DataTablePaginator</cite></b> configuration from the previous example:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTablePager.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTablePager.gif"
         style="border: 0px solid black"></span></p>
 
 <h4><a name="DataTable2.x-Filtering"></a>Filtering</h4>
@@ -1279,7 +1278,7 @@
     <li>place filter components inside of the table or anywhere on the page,</li>
     <li>customize all aspects of filtering behavior including search condition, case sensitivity, etc.,</li>
     <li>customize all aspects of filters' visual appearance,</li>
-    <li>use the composite filter builder (the <b><cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter-2.x">CompositeFilter</a></cite></b>
+    <li>use the composite filter builder (the <b><cite><a href="https://github.com/langfr/OpenFaces/wiki/CompositeFilter-2.x">CompositeFilter</a></cite></b>
         component) as a universal filter component to allow the user build complex filter criteria interactively.
     </li>
     <li>eaily add support for handling large data sets while utilizing all kinds of filters attached to the table.</li>
@@ -1305,7 +1304,7 @@
     </li>
     <li><u>&lt;o:compositeFilter&gt;</u> – displays a filter builder component where the user can compose a set of
         criteria based on table's columns. See the <a href="#DataTable2.x-UsingCompositeFilter">Using Composite
-            Filter</a> section below and the <b><cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter-2.x">CompositeFilter</a></cite></b>
+            Filter</a> section below and the <b><cite><a href="https://github.com/langfr/OpenFaces/wiki/CompositeFilter-2.x">CompositeFilter</a></cite></b>
         component documentation.
     </li>
 </ul>
@@ -1394,7 +1393,7 @@
 
 <p>The <b><cite>CompositeFilter</cite></b> component can also be used as a standalone filter where the user-composed
     filter criteria can be used by the application code without explicit attachment to a table. Please read the full
-    information about using the composite filter on the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter-2.x"><b><cite>CompositeFilter</cite></b>
+    information about using the composite filter on the <a href="https://github.com/langfr/OpenFaces/wiki/CompositeFilter-2.x"><b><cite>CompositeFilter</cite></b>
         documentation</a> page, and the sections below cover the details of using the simple filters.</p>
 
 <h5><a name="DataTable2.x-CustomizingFilteringOptions"></a>Customizing Filtering Options</h5>
@@ -1546,7 +1545,7 @@
 <p>There are also many drop-down field specific attributes in the <u>&lt;o:dropDownFieldFilter&gt;</u> tag. These are
     attributes such as <b>buttonAlignment</b>, <b>listAlignment</b>, <b>listStyle</b>, <b>listItemStyle</b>, etc. They
     have the same meaning as their counterparts in the <b>&lt;o:dropDownField&gt;</b> tag. Please see the <a
-            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DropDownField-2.x#DropDownField2.x-CustomizingAppearance">DropDownField</a> documentation
+            href="https://github.com/langfr/OpenFaces/wiki/DropDownField-2.x#DropDownField2.x-CustomizingAppearance">DropDownField</a> documentation
     for the description of these attributes.</p>
 
 <h4><a name="DataTable2.x-UsingDynamicLoading"></a>Using Dynamic Loading</h4>
@@ -1693,7 +1692,7 @@
         executed during the Ajax request. By default, no components outside of the table are submitted and thus only
         table parameters themselves are available on the server during the Ajax request, though you can include
         additional components into the list of submitted components using the <b>execute</b> attribute. See the details
-        on using the <b>render</b> and <b>execute</b> attributes in the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CommandButton-2.x">CommandButton</a>
+        on using the <b>render</b> and <b>execute</b> attributes in the <a href="https://github.com/langfr/OpenFaces/wiki/CommandButton-2.x">CommandButton</a>
         documentation.
     </li>
 </ul>
@@ -1734,7 +1733,7 @@
     other CSS declarations in your web design depend on a certain class name to be applied strictly to the row tags.</p>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
             Note that, in general, it is not recommended to create a design that depends on the way that component's
                 HTML is rendered. As a solution, the dedicated component's xxxStyle/xxxClass attributes should be used
                 for styling different parts of components instead.
@@ -1892,7 +1891,7 @@
 <p>Note that using <b>cellSelectable</b> and <b>selectableCells</b> attributes together is not allowed.</p>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 Note that using cell selection feature with row grouping feature is not allowed.
 </blockquote>
 
@@ -2365,7 +2364,7 @@ Note that using cell selection feature with row grouping feature is not allowed.
 
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 The row grouping feature is currently not compatible with the pagination feature.
 </blockquote>
 
@@ -2531,7 +2530,7 @@ The row grouping feature is currently not compatible with the pagination feature
     displayed records.</p>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 If the table has the pagination feature turned on, the summary values are calculated over the records on
                 the currently visible page, but not over the whole data set.
 </blockquote>
@@ -3090,7 +3089,7 @@ If the table has the pagination feature turned on, the summary values are calcul
 
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 The DataTable export functionality cannot be used on a grouped DataTable (the one whose Row Grouping
                 feature is currently in use).
 </blockquote>
@@ -3137,14 +3136,14 @@ The DataTable export functionality cannot be used on a grouped DataTable (the on
         <tr>
             <td class="confluenceTd"> Home</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/upleft.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/upleft.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Select the first currently visible row.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> End</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/downright.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/downright.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Select the last currently visible row.</td>
         </tr>
@@ -3178,14 +3177,14 @@ The DataTable export functionality cannot be used on a grouped DataTable (the on
         <tr>
             <td class="confluenceTd"> Page Up</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/up.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/up.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the next page.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> Page Down</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/down.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/down.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the previous page.</td>
         </tr>
@@ -3325,7 +3324,7 @@ The DataTable export functionality cannot be used on a grouped DataTable (the on
 </div>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutually exclusive.
 </blockquote>
 
@@ -3409,7 +3408,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>headerSectionStyle</b></td>
             <td class="confluenceTd"><b>headerSectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/headerSectionStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/headerSectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3417,7 +3416,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>bodySectionStyle</b></td>
             <td class="confluenceTd"><b>bodySectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/bodySectionStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/bodySectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3425,7 +3424,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>footerSectionStyle</b></td>
             <td class="confluenceTd"><b>footerSectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/footerSectionStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/footerSectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         </tbody>
@@ -3453,7 +3452,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>commonHeaderRowStyle</b></td>
             <td class="confluenceTd"><b>commonHeaderRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/commonHeaderRowStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/commonHeaderRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3461,7 +3460,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>headerRowStyle</b></td>
             <td class="confluenceTd"><b>headerRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/headerRowStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/headerRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3469,7 +3468,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>subHeaderRowStyle</b></td>
             <td class="confluenceTd"><b>subHeaderRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/filterRowStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/filterRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3495,7 +3494,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>footerRowStyle</b></td>
             <td class="confluenceTd"><b>footerRowClassv</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/footerRowStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/footerRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3503,7 +3502,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>commonFooterRowStyle</b></td>
             <td class="confluenceTd"><b>commonFooterRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/commonFooterRowStyle.gif"
+                    src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/commonFooterRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         </tbody>
@@ -3512,7 +3511,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
 
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 NOTE that although row style attribute declarations, and other <b><cite>DataTable</cite></b> styling
                 attributes, specify the way that appropriate parts of <b><cite>DataTable</cite></b> component will look
                 from the user's standpoint, the developers shouldn't rely on how the appropriate CSS classes are applied
@@ -3551,7 +3550,7 @@ NOTE that although row style attribute declarations, and other <b><cite>DataTabl
 <p>And here is the result:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTableStyles_XP.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTableStyles_XP.gif"
         style="border: 0px solid black"></span></p>
 
 <h5><a name="DataTable2.x-ColumnStyles"></a>Column Styles</h5>
@@ -3658,7 +3657,7 @@ NOTE that although row style attribute declarations, and other <b><cite>DataTabl
 <p><br class="atl-forced-newline"></p>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 You should specify all separator-related style attributes in the same way as the CSS border property but
                 without the prefix "border:".
 </blockquote>
@@ -3685,12 +3684,12 @@ You should specify all separator-related style attributes in the same way as the
 </div>
 <p>And here is the result:<br>
     <span class="image-wrap" style=""><img
-            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTableSeparators_XP.gif"
+            src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTableSeparators_XP.gif"
             style="border: 0px solid black"></span></p>
 
         
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 If the <b><cite>DataTable</cite></b> component displays any gridlines or separators, the <b>border</b>,
                 <b>rules,</b> and <b>cellSpacing</b> attributes of the <u>&lt;o:dataTable&gt;</u> take no effect.
 </blockquote>
@@ -4009,7 +4008,7 @@ If the <b><cite>DataTable</cite></b> component displays any gridlines or separat
     </li>
     <li>Resources from the <u>&lt;f:loadBundle&gt;</u> tag cannot be used inside Ajax-enabled components. Though this
         can easily be solved by using the <u>&lt;o:loadBundle&gt;</u> component. See the <a
-                href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/LoadBundle-2.x">LoadBundle</a> documentation.
+                href="https://github.com/langfr/OpenFaces/wiki/LoadBundle-2.x">LoadBundle</a> documentation.
     </li>
     <li>Component binding of <b><cite>DataTable</cite></b> <b><cite>and</cite></b> <b><cite>Column</cite></b> <b><cite>components
         cannot be used for session-scope bean</cite></b></li>

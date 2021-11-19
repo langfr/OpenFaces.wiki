@@ -20,10 +20,9 @@
     and/or click on caption.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/foldingPanel.png"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/foldingPanel.png"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/foldingpanel/" class="external-link" rel="nofollow">Online
-        Demo</a></p>
+</p>
 
 
 <h4><a name="FoldingPanel2.x-KeyFeatures"></a>Key Features</h4>
@@ -194,7 +193,7 @@
             <td class="confluenceTd"> This attribute is effective only when the <b>render</b> attribute is specified.
                 The <b>execute</b> attribute allows specifying the set of components whose data should be submitted for
                 processing to the server during the Ajax request. This attribute is similar to the <b>render</b>
-                attribute of the <u>&lt;o:commandButton&gt;</u> tag (see the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CommandButton-2.x">CommandButton</a>
+                attribute of the <u>&lt;o:commandButton&gt;</u> tag (see the <a href="https://github.com/langfr/OpenFaces/wiki/CommandButton-2.x">CommandButton</a>
                 documentation for details).
             </td>
         </tr>

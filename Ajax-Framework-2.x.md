@@ -35,7 +35,7 @@
     provided by the <tt>Ajax</tt> component. This is a non-visual component that can be attached to any other JSF
     component to reload other components when some particular event occurs. Actually the <b><cite>Ajax</cite></b>
     component has a wider purpose than just reloading components which makes it possible to perform dynamic page updates
-    to meet a wide range of scenarios that require Ajax page updates. Please see the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax-2.x">Ajax
+    to meet a wide range of scenarios that require Ajax page updates. Please see the <a href="https://github.com/langfr/OpenFaces/wiki/Ajax-2.x">Ajax
         component</a> documentation page for the detailed information on its capabilities and usage instructions.</p>
 
 <p>The OpenFaces components that have built-in Ajax features are configured to use Ajax by default. This is acceptable
@@ -51,9 +51,9 @@
     parameters in web.xml file or on a page-wide level using the <b><cite><a
             href="#AjaxFramework2.x-PageWideConfiguration">AjaxSettings</a></cite></b> component.</p>
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 Resources from the <u>&lt;f:loadBundle&gt;</u> tag cannot be used inside Ajax-enabled components. Use <u>&lt;o:loadBundle&gt;</u>
-tag instead. See the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/LoadBundle-2.x">LoadBundle</a> documentation.
+tag instead. See the <a href="https://github.com/langfr/OpenFaces/wiki/LoadBundle-2.x">LoadBundle</a> documentation.
 </blockquote>
 
 <h4><a name="AjaxFramework2.x-The%7B%7BAjaxRequest%7D%7DClass"></a>The <tt>AjaxRequest</tt> Class</h4>
@@ -332,7 +332,7 @@ tag instead. See the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Load
 <ul class="alternate" type="square">
     <li>Dynamic variables (such as xhtml template parameters or iterator/DataTable variable) cannot be used when
         declaring the action attribute, which is invoked with Ajax. You can work around this by using invoking the
-        appropriate Ajax request with the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax-2.x#Ajax2.x-PureJavaScriptAPI">JavaScript Ajax
+        appropriate Ajax request with the <a href="https://github.com/langfr/OpenFaces/wiki/Ajax-2.x#Ajax2.x-PureJavaScriptAPI">JavaScript Ajax
             API</a>, and passing the appropriate parameters using the <tt>params</tt> option like this: <tt>O$.ajax.request(this,
             event, {render: "form:component", listener: "MyBean.actionListener", params: {param1: "#{var1}", param2:
             "#{var2}"} });</tt></li>

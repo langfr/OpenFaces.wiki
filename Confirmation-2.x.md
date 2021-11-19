@@ -29,10 +29,9 @@
     a flexible invocation mechanism.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/Confirmation%202.x/confirmation.png"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/Confirmation%202.x/confirmation.png"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/confirmation/" class="external-link" rel="nofollow">Online
-        Demo</a></p>
+</p>
 
 
 <h4><a name="Confirmation2.x-KeyFeatures"></a>Key Features</h4>
@@ -287,7 +286,7 @@
     specifies a server action that should be executed when the button is pressed, similar to the <b>action</b> attribute
     of the standard <u>&lt;h:commandButton&gt;</u> tag or the <u>&lt;o:commandButton&gt;</u> tag. In addition, like in
     the <u>&lt;o:commandButton&gt;</u> tag, it is possible to use built-in Ajax capabilities in the <u>&lt;o:captionButton&gt;</u>
-    tag with the <b>render</b> and <b>execute</b> attributes (see the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CommandButton-2.x">CommandButton</a>
+    tag with the <b>render</b> and <b>execute</b> attributes (see the <a href="https://github.com/langfr/OpenFaces/wiki/CommandButton-2.x">CommandButton</a>
     documentation for details on using these attributes.</p>
 
 <p>Here's an example of specifying a window closing button with a custom image and a hint:</p>
@@ -327,7 +326,7 @@
 
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     The text set by the <b>message</b> and <b>details</b> attributes is not escaped and can contain HTML
     tags. Any user-entered text should be escaped prior to being used in these attributes.
 </blockquote>
@@ -581,7 +580,7 @@ buttonAreaStyle=<span class="code-quote">"border:2px solid green;"</span>
 <p>And here is the result:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/Confirmation%202.x/Confirmation_areas.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/Confirmation%202.x/Confirmation_areas.gif"
         style="border: 0px solid black"></span></p>
 
 <p>By using the <b>modalLayerStyle</b> and <b>modalLayerClass</b> attributes, you can also apply a style to the visible

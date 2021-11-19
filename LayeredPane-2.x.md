@@ -23,10 +23,9 @@
     client-side switching or Ajax-based page switching.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/layeredpane.jpg"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/layeredpane.jpg"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/layeredpane/" class="external-link" rel="nofollow">Online
-        Demo</a></p>
+    </p>
 
 <h4><a name="LayeredPane2.x-KeyFeatures"></a>Key Features</h4>
 

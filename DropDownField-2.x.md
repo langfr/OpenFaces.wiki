@@ -27,13 +27,12 @@
     suggestions based on user input and the ability to auto-complete user input in the input field. The
     drop-down list can be displayed in multiple columns and contain other JSF components.</p>
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDown_closed.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDown_closed.gif"
         style="border: 0px solid black"></span></p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDownField.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDownField.gif"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/dropdownfield/DropDownField_client.jsf">Online Demo</a>
 </p>
 
 
@@ -137,7 +136,7 @@
 
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     You can specify only non-null item value objects in any approach you use to specify drop-down list items.
 </blockquote>
 
@@ -283,13 +282,13 @@
     section, you should use a request-scope variable referring to the current item data in order for child components to
     display different data for each respective item.&nbsp;</p>
 
-<p>You can specify the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable-2.x#DataTable2.x-ColumnFacets">"header" and "footer" facets </a>,
-    <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable-2.x#DataTable2.x-ColumnStyles">styles</a> and <a
-            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable-2.x#DataTable2.x-SpecifyingUserEvents">client-side events</a> for the <u>&lt;o:column&gt;</u>
+<p>You can specify the <a href="https://github.com/langfr/OpenFaces/wiki/DataTable-2.x#DataTable2.x-ColumnFacets">"header" and "footer" facets </a>,
+    <a href="https://github.com/langfr/OpenFaces/wiki/DataTable-2.x#DataTable2.x-ColumnStyles">styles</a> and <a
+            href="https://github.com/langfr/OpenFaces/wiki/DataTable-2.x#DataTable2.x-SpecifyingUserEvents">client-side events</a> for the <u>&lt;o:column&gt;</u>
     tag. Also, the <u>&lt;o:column&gt;</u> tag has the <b>width</b>, <b>align</b> and <b>valign</b> attributes that are
     rendered onto the <u>&lt;col&gt;</u> tag of the respective column. In addition, it is possible to group several
     columns using the <u>&lt;o:columnGroup&gt;</u> tag and add additional group headers. For more details about the <u>
-        &lt;o:column&gt;</u> and <u>&lt;o:columnGroup&gt;</u> tags, see the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable-2.x">DataTable 2.x</a>
+        &lt;o:column&gt;</u> and <u>&lt;o:columnGroup&gt;</u> tags, see the <a href="https://github.com/langfr/OpenFaces/wiki/DataTable-2.x">DataTable 2.x</a>
     component documentation.</p>
 
 <p>Here's an example of specifying a multi-column drop-down list in the <b><cite>DropDownField</cite></b> component:</p>
@@ -695,7 +694,7 @@
 </div>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     All style attributes for a multi-column drop-down list should be specified as the CSS "border" property but without
     the prefix "border:".
 </blockquote>

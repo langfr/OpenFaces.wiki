@@ -19,9 +19,8 @@
     focused styles, distribution of the checkboxes into columns and rows, and so on.</p>
 
 <p><span class="image-wrap" style="">
-                <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/selectmanycheckbox.png"></span><br>
-    <a href="http://www.openfaces.org/demo/selectmanycheckbox/" class="external-link" rel="nofollow">Online
-        Demo</a></p>
+                <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/selectmanycheckbox.png"></span><br>
+</p>
 
 <h4><a name="SelectManyCheckbox2.x-KeyFeatures"></a>Key Features</h4>
 
@@ -238,7 +237,7 @@
 
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
 
     Note, that the <b>rows</b> and the <b>columns</b> attributes are mutually exclusive and cannot be used
     together.

@@ -15,10 +15,9 @@
     component and extends it with some additional features like rollover and focused styles and prompt text
     (is displayed when component's value is empty).</p>
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/inputtextarea.png"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/inputtextarea.png"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/inputtextarea/" class="external-link" rel="nofollow">Online
-        Demo</a></p>
+    </p>
 
 
 <h4><a name="InputTextarea2.x-KeyFeatures"></a>Key Features</h4>

@@ -34,9 +34,9 @@
 <p>The <b><cite>FileUpload</cite></b> component allows adding the single and multiple file upload capability
     to your applications.</p>
 
-<p><img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/FileUpload%202.x/UploadFile_In_DataTable.png">
+<p><img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/FileUpload%202.x/UploadFile_In_DataTable.png">
     <br>
-    <a href="http://www.openfaces.org/demo/">Online Demo</a></p>
+</p>
 
 
 
@@ -80,7 +80,7 @@
 </div>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     Note that, if you are using OpenFaces 2.0, you will need this ResourceFilter anyway.
 </blockquote>
 
@@ -158,7 +158,7 @@
     component's supported extensions in file dialog window, the <b>acceptedMimeTypes</b> attribute is used.</p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     Note that <b>acceptedMimeTypes</b> attribute is supported for only HTML5-supported browsers.
 </blockquote>
 
@@ -280,7 +280,7 @@
 </div>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     Note that due to the technical limitations of FileUpload being a pure HTML component, without using any
     browser plug-ins, checking the size of file against file size limit is not a byte-to-byte strict
     checking, and there can be a checking error of up to 1Kb.
@@ -554,7 +554,7 @@
     will be uploaded: <i>parallel</i> or <i>sequential</i>.</p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     Note that you can specify to show useful information (such as size of file) for status with attributes:
     <b>inProgressStatusText</b>, <b>stoppedStatusText</b>, <b>uploadedStatusText</b>.<br>
     Here is FileUpload component which shows size and current uploaded size(only when upload in progress) of
@@ -696,7 +696,7 @@
 
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     Note that, if you want to remove default behavior for <b>onwrongfiletype</b> and <b>ondirectorydropped</b> events,
     your handler function should return false.
 </blockquote>

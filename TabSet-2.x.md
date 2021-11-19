@@ -24,9 +24,9 @@
     means for configuring tabs, their content, placement and appearance.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/tabSet/1-main.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/tabSet/1-main.gif"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/tabset/" class="external-link" rel="nofollow">Online Demo</a></p>
+</p>
 
 
 <h4><a name="TabSet2.x-KeyFeatures"></a>Key Features</h4>
@@ -191,7 +191,7 @@
 <p><br class="atl-forced-newline"></p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     You should specify the <b>frontBorderStyle</b> and <b>backBorderStyle</b> attributes in the same way as
     the CSS border property but without the "border:" prefix.
 </blockquote>
@@ -210,7 +210,7 @@ backBorderStyle=<span class="code-quote">"2px solid blue"</span>
     And here is the result:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/tabSet/2-tabSetBorders.gif"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/tabSet/2-tabSetBorders.gif"
         style="border: 0px solid black"></span></p>
 
 <h4><a name="TabSet2.x-KeyboardSupport"></a>Keyboard Support</h4>

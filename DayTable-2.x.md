@@ -56,9 +56,8 @@
     multiple resources, for example the schedule of tasks for several people.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DayTable%202.x/daytable.png"
+        src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DayTable%202.x/daytable.png"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/daytable/" class="external-link" rel="nofollow">Online Demo</a>
 </p>
 
 
@@ -191,7 +190,7 @@
     <li><tt>getRemovedEventIds()</tt> – returns a non-null array of event Ids that should be removed from the database.
 
         <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
             Be sure to assign an ID for all events returned by the <tt>getAddedEvents()</tt> method.
         </blockquote>
 
@@ -381,7 +380,7 @@
 </div>
 <p>The code above will produce the following output in the browser:<br>
     <span class="image-wrap" style=""><img
-            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DayTable%202.x/daySwictherDefault.gif"
+            src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/DayTable%202.x/daySwictherDefault.gif"
             style="border: 0px solid black"></span></p>
 
 <p>In case when <u>&lt;o:daySwitcher&gt;</u> specified outside of day table the <b>for</b> attribute should point to id
@@ -506,7 +505,7 @@
     your backing bean to save the scroll position that might have been changted by the user.</p>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+<img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     All date/time formats are specified with the standard Java notation as specified by the <tt><a
         href="http://java.sun.com/j2se/1.5.0/docs/api/java/text/SimpleDateFormat.html" class="external-link"
         rel="nofollow">SimpleDateFormat</a></tt> class.

@@ -25,9 +25,9 @@
 
 <p><span class="image-wrap" style="">
     <img
-            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/SelectOneMenu/1-main.png"
+            src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/SelectOneMenu/1-main.png"
             style="border: 1px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/selectonemenu/" class="external-link" rel="nofollow">Online Demo</a></p>
+</p>
 
 <h4><a name="SelectOneMenu2.x%28Incomplete%29-KeyFeatures"></a>Key Features</h4>
 
@@ -44,7 +44,7 @@
 
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     This documentation page is under construction
 </blockquote>
 <h4><a name="SelectOneMenu2.x%28Incomplete%29-SupportingallfeaturesofthestandardSelectOneMenucomponent"></a>Supporting
@@ -227,9 +227,9 @@
     value in selected value field. Below you can see results of using tag with <b>itemPresentationColumn</b>
     attribute and without it.<br>
         <span class="image-wrap" style=""><img
-                src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/SelectOneMenu/2.png"
+                src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/SelectOneMenu/2.png"
                 style="border: 1px solid black"></span> <span class="image-wrap" style=""><img
-            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/SelectOneMenu/3-without_prescol.png"
+            src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/SelectOneMenu/3-without_prescol.png"
             style="border: 1px solid black"></span></p>
 
 <h4><a name="SelectOneMenu2.x%28Incomplete%29-AutoSuggestiondifference"></a>Auto-Suggestion difference</h4>
@@ -240,7 +240,7 @@
     applied on toString() method of object or on the getAsString() method of jsf converter if you specified it.</p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     You can fully remove suggestions from component, by setting suggestioMode attribute to none. It also
     fully remove input field which show on element double click.
 </blockquote>

@@ -76,7 +76,7 @@
 </div>
 <p>TOCEND</p>
 <p><br>
-    <a href="http://openfaces.org/demo/validators/" class="external-link" rel="nofollow">Online Demo</a></p>
+    </p>
 
 <h4><a name="ValidationFramework2.x-Introduction"></a>Introduction</h4>
 
@@ -158,7 +158,7 @@
     steps:</p>
 
 <p>1. Attach the OpenFaces library to your project by following the instructions in the <a
-        href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Installation+and+Configuration+2.x#InstallationandConfiguration2.x-Installation">Installation</a>
+        href="https://github.com/langfr/OpenFaces/wiki/Installation+and+Configuration+2.x#InstallationandConfiguration2.x-Installation">Installation</a>
     section.</p>
 
 <p>2. Set the application-scope context parameter <b>org.openfaces.validation.clientValidation</b> to <i>"onSubmit"</i>
@@ -208,7 +208,7 @@
                 href="#ValidationFramework2.x-Percomponent">per-component</a> configuration.
 
         <blockquote>
-            <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+            <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
             Configuration settings are applied hierarchically. That is, the component-level validation
             configuration takes precedence over form-wide settings, while form-wide configuration prevails
             over application-wide settings.
@@ -231,7 +231,7 @@
                 href="#ValidationFramework2.x-ComponentAttributes">excluded</a> from automatic on-submit validation.
 
         <blockquote>
-            <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+            <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
             The logic of a client-side validator is equivalent to the corresponding server-side validator or
             converter. That is, if validation is passed for a given component on the client side, the
             validation and conversion will pass on the server side for this component, too.
@@ -263,7 +263,7 @@
             href="#ValidationFramework2.x-Percomponent">per-component</a> settings.</p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     It is possible to submit a form without validation (see the section <a
         href="#ValidationFramework2.x-ClientSideAPI">Client-Side API</a>) and exclude a&nbsp;particular
     component from the validation lifecycle (see the section <a
@@ -364,7 +364,7 @@
 </div>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     In the current version, the <cite>ConvertDateTime</cite> component can validate dates on the client side
     only in the English locale format.
 </blockquote>
@@ -1396,7 +1396,7 @@
     because it will not cause any trouble.</p>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     The JavaScript code provided as the <em>clientFunction</em> parameter will be wrapped into
     a JavaScript function and invoked during client-side validation. The server-side method referenced with
     the <em>serverFunction</em> parameter will be invoked during a standard JSF validation phase on the
@@ -1688,7 +1688,7 @@
 </div>
 
 <blockquote>
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    <img src="https://github.com/langfr/OpenFaces/blob/master/wikiResources/warning.gif">
     The org.openfaces.Equal must be rendered after the component specified by the <b>for</b> attribute.&nbsp;
 </blockquote>
 <div class="code panel" style="border-width: 1px;">
